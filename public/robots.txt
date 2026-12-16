@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.vallesmotos.example/sitemap-index.xml
+Sitemap: https://clinica-dental-flores9.vercel.app/sitemap-index.xml
