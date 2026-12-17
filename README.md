@@ -46,7 +46,7 @@ Los datos de salud son de categoría especial (art. 9 del RGPD). Cómo se ha enf
 
 - **Minimizar:** los formularios no piden datos clínicos. El campo de motivo es opcional, limitado a 400 caracteres y avisa de que no hace falta contar detalles.
 - **Consentimiento explícito y separado** para los datos de salud que el paciente decida escribir (casilla distinta de la de privacidad, sin marcar de inicio).
-- **Sin terceros:** la web no pone cookies, no guarda nada en el navegador y no contacta con dominios externos. Tipografías y fotos están alojadas en la propia web, y el mapa se abre en otra página.
+- **Sin terceros:** la web no pone cookies, solo guarda en el navegador el modo claro/oscuro si el visitante lo elige con el botón (clave `tema`) y no contacta con dominios externos. Tipografías y fotos están alojadas en la propia web, y el mapa se abre en otra página.
 - **Textos legales** con el responsable, los datos de salud, la base jurídica, la conservación (la historia clínica tiene plazos propios, como mínimo cinco años desde el alta) y los derechos.
 
 Pendiente antes de recoger datos reales:
