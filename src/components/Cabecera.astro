@@ -1,4 +1,5 @@
 ---
+import Instalar from './Instalar.astro';
 import Tema from './Tema.astro';
 import { menu, sitio } from '../lib/sitio';
 interface Props { ruta: string }
@@ -21,6 +22,7 @@ const actual = (href: string) => (ruta === href || (href !== '/' && ruta.startsW
       <a class="cabecera__tel" href={`tel:${sitio.telefono}`}>{sitio.telefonoVisible}</a>
       <a class="btn btn--peq cabecera__cita" href="/cita/">Pedir cita</a>
       <Tema />
+      <Instalar />
       <button class="burger" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir el menú"><span></span></button>
     </div>
   </div>

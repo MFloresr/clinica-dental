@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "Clínica Dental Alba",
+  "short_name": "Clínica",
+  "description": "Clínica dental con revisiones, empastes, endodoncias, implantes, ortodoncia, blanqueamiento y odontopediatría. Primera visita de valoración y presupuesto por escrito antes de empezar.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f1f4f3",
+  "theme_color": "#f1f4f3",
+  "icons": [
+    {
+      "src": "/pwa/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
